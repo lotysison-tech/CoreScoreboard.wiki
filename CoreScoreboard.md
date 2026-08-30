@@ -1,3 +1,39 @@
+# CoreScoreboard 1.0.1
+
+**CoreScoreboard** is a lightweight and easy-to-use scoreboard plugin for Minecraft servers running Paper or Purpur 1.21.x.
+
+### Features
+
+* Clean sidebar scoreboard
+* Display player and economy information
+* Easy configuration
+* Fast and lightweight
+* Low resource usage
+* Compatible with Paper and Purpur
+* Supports Minecraft 1.21.x
+
+### What's Changed in 1.0.1
+
+* Added support for **Minecraft 1.21.1 and newer 1.21.x versions**
+* Improved compatibility with **Paper and Purpur**
+* Improved scoreboard stability
+* Optimized plugin performance
+* Reduced resource usage
+* Fixed minor bugs from version 1.0.0
+* Improved configuration handling
+
+### Installation
+
+1. Download `CoreScoreboard-1.0.1.jar`.
+2. Place it in your server's `plugins` folder.
+3. Restart the server.
+4. Configure the plugin using its configuration file.
+
+### Compatibility
+
+**Minecraft Java Edition 1.21.x**
+**Paper / Purpur 1.21.x**
+
 # CoreScoreboard 1.0.0
 
 CoreScoreboard is a lightweight and customizable scoreboard plugin for Minecraft 1.21.1 servers running Paper or Purpur.
